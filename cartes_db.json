@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "nom": "Goku Super Saiyan",
+    "serie": "DBZ",
+    "rarete": "Rare",
+    "prix": 15.0,
+    "image": "https://i.pinimg.com/1200x/d4/ce/ae/d4ceae5c4497970952b3cda22954608e.jpg"
+  },
+  {
+    "id": 2,
+    "nom": "Vegeta",
+    "serie": "DBZ",
+    "rarete": "Commune",
+    "prix": 3.0,
+    "image": "https://i.pinimg.com/736x/b4/c1/8b/b4c18b57d49c2fe7db7c4ff074a14809.jpg"
+  },
+  {
+    "id": 3,
+    "nom": "Gohan",
+    "serie": "DBZ",
+    "rarete": "Commune",
+    "prix": 2.5,
+    "image": "https://i.pinimg.com/736x/e1/cf/89/e1cf89e1b0c2fe5f5749e204543b1960.jpg"
+  },
+  {
+    "id": 4,
+    "nom": "Piccolo",
+    "serie": "DBZ",
+    "rarete": "Peu commune",
+    "prix": 5.0,
+    "image": "https://i.pinimg.com/1200x/64/90/3a/64903a0366f003ecce866b19991c62ea.jpg"
+  },
+  {
+    "id": 5,
+    "nom": "Freezer",
+    "serie": "DBZ",
+    "rarete": "Rare",
+    "prix": 12.0,
+    "image": "https://i.pinimg.com/736x/13/c4/ae/13c4aea975192e5af3bfd7a8f56bde92.jpg"
+  },
+  {
+    "id": 6,
+    "nom": "Cell",
+    "serie": "DBZ",
+    "rarete": "Rare",
+    "prix": 10.0,
+    "image": "https://i.pinimg.com/736x/dc/ab/a1/dcaba1fc3e854edea21a393c407702ee.jpg"
+  },
+  {
+    "id": 7,
+    "nom": "Majin Buu",
+    "serie": "DBZ",
+    "rarete": "Très Rare",
+    "prix": 20.0,
+    "image": "https://i.pinimg.com/736x/5b/84/97/5b84970834caad99ae98d911a3bbb332.jpg"
+  },
+  {
+    "id": 8,
+    "nom": "Trunks",
+    "serie": "DBZ",
+    "rarete": "Peu commune",
+    "prix": 4.0,
+    "image": "https://i.pinimg.com/736x/21/c1/e9/21c1e9ca7aa72501d8cb967a2fd4e0f5.jpg"
+  },
+  {
+    "id": 9,
+    "nom": "Goku Ultra Instinct",
+    "serie": "DBS",
+    "rarete": "Légendaire",
+    "prix": 50.0,
+    "image": "https://i.pinimg.com/1200x/85/f5/35/85f5352771da6cf9354705bd927ed825.jpg"
+  },
+  {
+    "id": 10,
+    "nom": "Broly",
+    "serie": "DBS",
+    "rarete": "Très Rare",
+    "prix": 25.0,
+    "image": "https://i.pinimg.com/1200x/c1/f6/fb/c1f6fbfcc94a0911c76d0b38948cf5d5.jpg"
+  },
+  {
+    "id": 11,
+    "nom": "Gogeta Blue",
+    "serie": "DBS",
+    "rarete": "Très Rare",
+    "prix": 100.0,
+    "image": "https://i.pinimg.com/736x/4f/61/ee/4f61ee795fff0db178c4c9f2c7042e21.jpg"
+  },
+  {
+    "id": 12,
+    "nom": "Vegeto Blue",
+    "serie": "DBS",
+    "rarete": "Très Rare",
+    "prix": 150.0,
+    "image": "https://i.pinimg.com/736x/52/da/5c/52da5c44a7e9d2868b5fd96091aa779e.jpg"
+  },
+  {
+    "id": 13,
+    "nom": "Gohan Beast",
+    "serie": "DBS",
+    "rarete": "Très rare",
+    "prix": 300.0,
+    "image": "https://i.pinimg.com/736x/89/73/5a/89735a24a1529971fc31b3245f0994b9.jpg"
+  }
+]
